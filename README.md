@@ -6,8 +6,7 @@
 <br><br>
 <br><br>
 <img
-src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjN3dzB3ZXdwbnZjam0yYnM1eG51bjhhdTdud3k2aGoyOHFuZWJqNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LPFNd1AJBoYcVUExmE/giphy.gif"/>
-
+src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHVyNXoyanVhaTBucTF6OGN5eWx2eWx3OW81bXJ3OW56bmZvb2t6MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L0ITn26XOSdBGirR5T/giphy.gif"/>
 
 
 
@@ -19,7 +18,7 @@ src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjN3dzB3ZXdwbnZjam0yYnM1eG
 ---
 
 ### 🧠 About Me 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXl3d3N6eHZ4NGgzNWRpcW4wMjFuMDZrY2VjcXdkazNxYW90MWhubyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VRyiBxgvy9H3y/giphy.gif" />
+
 
 I'm **Mohamed Yasser**, a Cyber Security student passionate about **Web Pentesting**, **Mobile Pentesting**, **WiFi Pentesting**, and **AI Technology**.
 
