@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Hi+what'sup?...+👋;I'm+Mohamed+Yasser(MOKA...);🛡️+Cyber+Security+Student;%7C%7C+CTF+Player%7C%7C;Professional+Penetration+Tester;" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=e86523&center=true&vCenter=true&width=600&lines=Hi+what'sup?...+👋;I'm+Mohamed+Yasser(MOKA...);🛡️+Cyber+Security+Student;%7C%7C+CTF+Player%7C%7C;Professional+Penetration+Tester;"/>
 
 <br><br>
 <br><br>
@@ -25,20 +25,19 @@ I'm **Mohamed Yasser**, a Cyber Security student passionate about **Web Pentesti
 
 I enjoy building Cyber Security projects, contributing to the field, and competing in **CTFs**.
 
-🚀 Currently working on earning **eCPPT** ***Certificate*** by **INE**.
+🤘Currently working on earning **eCPPT** ***Certificate*** by **INE**.
 
 
 ---
 
 ## ⚡ Modes
-
 <div align="center">
 
-| 🧠 Innovation Mode | 🌐 Development Mode |
-|:---:|:---:|
-| Building smart **IoT & Robotics systems** that interact with the real world | Creating **modern web applications** with scalable technologies |
-| 🏆 **Competition Mode** | 🔍 **Focus Mode** |
-| Preparing high-impact projects for **tech competitions & research** | Grinding hard in my **senior year** while leveling up my skills |
+
+| 🧠 Certification Mode | 🏆 Competition Mode |
+| :--- | :--- |
+| I've earned the **eWAPT certification** | Participating in **CTF challenges** |
+| Preparing for earning **eCPPT** | **FUN_FACT:** My favorite type is **BOOT2ROOT** |
 
 </div>
 
@@ -84,22 +83,13 @@ I enjoy building Cyber Security projects, contributing to the field, and competi
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Mohamed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Moh4m3d-Y4223r&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Moh4m3d-Y4223r&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
 ---
 
 ## 🔗 Connect With Me
 
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:my487731@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamedxx)
 
 </div>
@@ -108,7 +98,7 @@ I enjoy building Cyber Security projects, contributing to the field, and competi
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3d2N5Y2d1NHF2eWhkbmNnOHl2OHF5ZXA5MGxhdDV5cjVoaTNhc2g3NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4eDedxlMhycHATSPLb/giphy.gif" width="300" />
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MnR0eHU0a240OGZrdWFyZnE0a3hubThta3B2bGdqeXRvY3YzYXo3ayZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/7wAre0cH6pPoI/giphy.gif" width="300" />
 
 ### 🛡️ Built With ❤️
 **Powered by Moh4m3d_Y422er**
@@ -116,7 +106,6 @@ I enjoy building Cyber Security projects, contributing to the field, and competi
 *"The quieter you become, the more you are able to hear."*
 
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWxveXAwYWwydHdtNWljaGloMGVzMXY5ODVjdjU5d2RjeGlzZjV2eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Rik9n81Vda3rzr5F8h/giphy.gif" width="320" />
 
 
 
