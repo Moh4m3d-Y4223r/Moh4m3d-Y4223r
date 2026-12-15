@@ -1,111 +1,28 @@
-<div align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=moh4m3d-y4223r"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=moh4m3d-y4223r&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192517610%3Fu%3D39c903908f937917a95e10cd2927a81965e284e8%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=moh4m3d-y4223r&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F192517610%3Fu%3D39c903908f937917a95e10cd2927a81965e284e8%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Mohamed Yasser's projects" />
+</picture></a>
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=e86523&center=true&vCenter=true&width=600&lines=Hi+what'sup?...+👋;I'm+Mohamed+Yasser(MOKA...);🛡️+Cyber+Security+Student;%7C%7C+CTF+Player%7C%7C;Professional+Penetration+Tester;"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=moh4m3d-y4223r&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=moh4m3d-y4223r&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<br><br>
-<br><br>
-<img
-src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHVyNXoyanVhaTBucTF6OGN5eWx2eWx3OW81bXJ3OW56bmZvb2t6MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L0ITn26XOSdBGirR5T/giphy.gif"/>
+<a href="https://github.com/moh4m3d-y4223r">GitHub</a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=moh4m3d-y4223r&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=moh4m3d-y4223r&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Yasser: I'm Mohamed Yasser, a 20-year-old Computer Science student passionate about Pentesting , Hacking ,and Bug Hunting!" />
+</picture>
 
+### Up close
 
-![Profile Views](https://komarev.com/ghpvc/?username=Moh4m3d-Y4223r&color=green)
+<a href="https://github.com/Moh4m3d-Y4223r/GermanLearningPlatform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=0&r=GermanLearningPlatform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=0&r=GermanLearningPlatform&mode=dark&v=2026-11-11" width="49%" alt="GermanLearningPlatform: My Next.js German learning app and for the backend I used supabase" /></picture></a> <a href="https://github.com/Moh4m3d-Y4223r/Movie_Explorer-Flutter-Project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=1&r=Movie_Explorer-Flutter-Project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=1&r=Movie_Explorer-Flutter-Project&mode=dark&v=2026-11-11" width="49%" alt="Movie_Explorer-Flutter-Project: this is a full structured project for Flutter and Dart Mobile Application for movie explorer" /></picture></a>
+<a href="https://github.com/Moh4m3d-Y4223r/OpenGL_DinosaurGame"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=2&r=OpenGL_DinosaurGame&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=2&r=OpenGL_DinosaurGame&mode=dark&v=2026-11-11" width="49%" alt="OpenGL_DinosaurGame: Dinosaur T-Rex Game This Easter Egg is usually hidden on the No Internet connection error page in Google's Chrome web browser and played offline. Here I build it using Only Python OpenGL full project with new features" /></picture></a> <a href="https://github.com/Moh4m3d-Y4223r/Moh4m3d-Y4223r"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=3&r=Moh4m3d-Y4223r&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=moh4m3d-y4223r&i=3&r=Moh4m3d-Y4223r&mode=dark&v=2026-11-11" width="49%" alt="Moh4m3d-Y4223r: " /></picture></a>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=moh4m3d-y4223r&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=moh4m3d-y4223r&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</div>
-
----
-
-### 🧠 About Me 
-
-
-I'm **Mohamed Yasser**, a Cyber Security student passionate about **Web Pentesting**, **Mobile Pentesting**, **WiFi Pentesting**, and **AI Technology**.
-
-I enjoy building Cyber Security projects, contributing to the field, and competing in **CTFs**.
-
-🤘Currently working on earning **eCPPT** ***Certificate*** by **INE**.
-
-
----
-
-## ⚡ Modes
-<div align="center">
-
-
-| 🧠 Certification Mode | 🏆 Competition Mode |
-| :--- | :--- |
-| I've earned the **eWAPT certification** | Participating in **CTF challenges** |
-| Preparing for earning **eCPPT** | **FUN_FACT:** My favorite type is **BOOT2ROOT** |
-
-</div>
-
----
-
-## 🛠️ Tools & Techniques
-
-<div align="center">
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-FF0000?style=for-the-badge&logo=nsa&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-black?style=for-the-badge&logo=linux&logoColor=white)
-![John the Ripper](https://img.shields.io/badge/John%20the%20Ripper-8B0000?style=for-the-badge&logo=gnu&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-FF4500?style=for-the-badge&logo=hashnode&logoColor=white)
-![Frida](https://img.shields.io/badge/Frida-00BFFF?style=for-the-badge&logo=android&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLmap-CC2927?style=for-the-badge&logo=databricks&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-</div>
-
----
-
-## 💻 Programming Languages
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-</div>
-
----
-
----
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:my487731@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohamedxx)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MnR0eHU0a240OGZrdWFyZnE0a3hubThta3B2bGdqeXRvY3YzYXo3ayZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/7wAre0cH6pPoI/giphy.gif" width="300" />
-
-### 🛡️ Built With ❤️
-**Powered by Moh4m3d_Y422er**
-
-*"The quieter you become, the more you are able to hear."*
-
-
-
-
-
-</div>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=moh4m3d-y4223r">GitSkins</a></sub>
